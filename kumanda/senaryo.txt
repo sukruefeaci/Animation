@@ -1,0 +1,17 @@
+TUNCAY: Dayı! Salonda portal açık! Neden salonda portal açık?!
+HİKMET: Kumanda kayboldu.
+TUNCAY: Kumanda mı? Koltuğun altına baktın mı?
+HİKMET: Bakmadım. Kumandanın kaybolmadığı bir evrene bakacağım.
+TUNCAY: Dayı, buradakiler kumandaya tapıyor!
+HİKMET: Pil kapağı yok. Olmaz.
+TUNCAY: Dayı, bu kumanda... bizi zaplıyor!
+HİKMET: Olmaz.
+HİKMET: Olmaz.
+HİKMET: Olmaz.
+TUNCAY: Burası... bizim ev mi?
+HİKMET: Değil. Bizim koltuk daha rahat.
+TUNCAY: Kumanda... koltuğun altındaymış.
+HİKMET: Biliyorum.
+TUNCAY: Ne?! Biliyor muydun? O zaman bütün bunlar niye?!
+HİKMET: Kalkmak istemedim.
+HİKMET: Hadi. Başka kanala bakalım.
