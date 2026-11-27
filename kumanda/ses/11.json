@@ -1,0 +1,26 @@
+{
+ "speaker": "TUNCAY",
+ "text": "Burası... bizim ev mi?",
+ "words": [
+  {
+   "w": "Burası...",
+   "start": 0.0,
+   "end": 0.789
+  },
+  {
+   "w": "bizim",
+   "start": 1.173,
+   "end": 1.428
+  },
+  {
+   "w": "ev",
+   "start": 1.474,
+   "end": 1.556
+  },
+  {
+   "w": "mi?",
+   "start": 1.602,
+   "end": 1.997
+  }
+ ]
+}

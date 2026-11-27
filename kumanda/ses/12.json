@@ -1,0 +1,31 @@
+{
+ "speaker": "HİKMET",
+ "text": "Değil. Bizim koltuk daha rahat.",
+ "words": [
+  {
+   "w": "Değil.",
+   "start": 0.0,
+   "end": 0.557
+  },
+  {
+   "w": "Bizim",
+   "start": 1.161,
+   "end": 1.591
+  },
+  {
+   "w": "koltuk",
+   "start": 1.683,
+   "end": 2.125
+  },
+  {
+   "w": "daha",
+   "start": 2.194,
+   "end": 2.438
+  },
+  {
+   "w": "rahat.",
+   "start": 2.485,
+   "end": 3.158
+  }
+ ]
+}

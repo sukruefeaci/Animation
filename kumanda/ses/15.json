@@ -1,0 +1,46 @@
+{
+ "speaker": "TUNCAY",
+ "text": "Ne?! Biliyor muydun? O zaman bütün bunlar niye?!",
+ "words": [
+  {
+   "w": "Ne?!",
+   "start": 0.0,
+   "end": 0.511
+  },
+  {
+   "w": "Biliyor",
+   "start": 1.022,
+   "end": 1.347
+  },
+  {
+   "w": "muydun?",
+   "start": 1.393,
+   "end": 1.8
+  },
+  {
+   "w": "O",
+   "start": 2.183,
+   "end": 2.252
+  },
+  {
+   "w": "zaman",
+   "start": 2.322,
+   "end": 2.577
+  },
+  {
+   "w": "bütün",
+   "start": 2.624,
+   "end": 2.891
+  },
+  {
+   "w": "bunlar",
+   "start": 2.937,
+   "end": 3.274
+  },
+  {
+   "w": "niye?!",
+   "start": 3.344,
+   "end": 4.087
+  }
+ ]
+}

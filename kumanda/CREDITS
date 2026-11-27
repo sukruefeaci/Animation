@@ -1,0 +1,17 @@
+KUMANDA — üçüncü taraf varlıklar ve lisanslar
+
+Seslendirme
+- ElevenLabs Text-to-Speech (eleven_multilingual_v2), sesler: "Seyfullah Kartal - Deep and Muffled" (Hikmet),
+  "Mark - Cartoonish, Funny and Cheerful" (Tuncay). Kullanım ElevenLabs hizmet şartlarına ve hesabın planına tabidir
+  (ücretsiz plan ticari kullanıma izin vermez).
+
+Yazı tipleri (SIL Open Font License 1.1, Google Fonts — github.com/google/fonts)
+- Baloo 2 (Ek Type), Bungee (David Jonathan Ross), VT323 (Peter Hull)
+
+Müzik ve ses efektleri
+- Tamamı kodla (numpy/scipy) sentezlendi; hazır örnek ya da kayıt kullanılmadı.
+
+Görüntü
+- Tamamı kodla çizildi (Canvas 2D). Çizim motoru, enstrüman ve efekt fonksiyonlarının bir kısmı
+  Lemo-Opuscar kütüphanesinin scifi-toon stil demosundan uyarlandı (github.com/lemomo-ai/lemo-opuscar, LICENSE dosyasına bakın).
+- Esinlenme: yetişkin animasyon dönemi bilim kurgu sitcom çizgi filmleri (yalnızca dilbilgisi; karakter, tasarım veya müzik alınmadı).

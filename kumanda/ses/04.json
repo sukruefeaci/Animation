@@ -1,0 +1,36 @@
+{
+ "speaker": "HİKMET",
+ "text": "Bakmadım. Kumandanın kaybolmadığı bir evrene bakacağım.",
+ "words": [
+  {
+   "w": "Bakmadım.",
+   "start": 0.0,
+   "end": 0.743
+  },
+  {
+   "w": "Kumandanın",
+   "start": 1.347,
+   "end": 2.02
+  },
+  {
+   "w": "kaybolmadığı",
+   "start": 2.136,
+   "end": 2.949
+  },
+  {
+   "w": "bir",
+   "start": 3.007,
+   "end": 3.158
+  },
+  {
+   "w": "evrene",
+   "start": 3.204,
+   "end": 3.634
+  },
+  {
+   "w": "bakacağım.",
+   "start": 3.68,
+   "end": 4.551
+  }
+ ]
+}

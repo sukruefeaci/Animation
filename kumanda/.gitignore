@@ -1,0 +1,9 @@
+out/
+stills/
+bin/
+.tools/
+music/stems/
+events.json
+music/*.wav
+voices/*.wav
+ses/test/

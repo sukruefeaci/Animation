@@ -1,0 +1,480 @@
+[
+ {
+  "speaker": "TUNCAY",
+  "text": "Dayı! Salonda portal açık! Neden salonda portal açık?!",
+  "words": [
+   {
+    "w": "Dayı!",
+    "start": 0.0,
+    "end": 0.615
+   },
+   {
+    "w": "Salonda",
+    "start": 0.766,
+    "end": 1.324
+   },
+   {
+    "w": "portal",
+    "start": 1.37,
+    "end": 1.718
+   },
+   {
+    "w": "açık!",
+    "start": 1.776,
+    "end": 2.171
+   },
+   {
+    "w": "Neden",
+    "start": 2.287,
+    "end": 2.717
+   },
+   {
+    "w": "salonda",
+    "start": 2.833,
+    "end": 3.262
+   },
+   {
+    "w": "portal",
+    "start": 3.32,
+    "end": 3.68
+   },
+   {
+    "w": "açık?!",
+    "start": 3.738,
+    "end": 4.412
+   }
+  ],
+  "i": 1,
+  "file": "ses/01.mp3",
+  "dur": 4.441
+ },
+ {
+  "speaker": "HİKMET",
+  "text": "Kumanda kayboldu.",
+  "words": [
+   {
+    "w": "Kumanda",
+    "start": 0.0,
+    "end": 0.511
+   },
+   {
+    "w": "kayboldu.",
+    "start": 0.569,
+    "end": 1.533
+   }
+  ],
+  "i": 2,
+  "file": "ses/02.mp3",
+  "dur": 1.567
+ },
+ {
+  "speaker": "TUNCAY",
+  "text": "Kumanda mı? Koltuğun altına baktın mı?",
+  "words": [
+   {
+    "w": "Kumanda",
+    "start": 0.0,
+    "end": 0.627
+   },
+   {
+    "w": "mı?",
+    "start": 0.708,
+    "end": 0.952
+   },
+   {
+    "w": "Koltuğun",
+    "start": 1.045,
+    "end": 1.44
+   },
+   {
+    "w": "altına",
+    "start": 1.498,
+    "end": 1.776
+   },
+   {
+    "w": "baktın",
+    "start": 1.823,
+    "end": 2.206
+   },
+   {
+    "w": "mı?",
+    "start": 2.252,
+    "end": 2.786
+   }
+  ],
+  "i": 3,
+  "file": "ses/03.mp3",
+  "dur": 2.821
+ },
+ {
+  "speaker": "HİKMET",
+  "text": "Bakmadım. Kumandanın kaybolmadığı bir evrene bakacağım.",
+  "words": [
+   {
+    "w": "Bakmadım.",
+    "start": 0.0,
+    "end": 0.743
+   },
+   {
+    "w": "Kumandanın",
+    "start": 1.347,
+    "end": 2.02
+   },
+   {
+    "w": "kaybolmadığı",
+    "start": 2.136,
+    "end": 2.949
+   },
+   {
+    "w": "bir",
+    "start": 3.007,
+    "end": 3.158
+   },
+   {
+    "w": "evrene",
+    "start": 3.204,
+    "end": 3.634
+   },
+   {
+    "w": "bakacağım.",
+    "start": 3.68,
+    "end": 4.551
+   }
+  ],
+  "i": 4,
+  "file": "ses/04.mp3",
+  "dur": 4.598
+ },
+ {
+  "speaker": "TUNCAY",
+  "text": "Dayı, buradakiler kumandaya tapıyor!",
+  "words": [
+   {
+    "w": "Dayı,",
+    "start": 0.0,
+    "end": 0.615
+   },
+   {
+    "w": "buradakiler",
+    "start": 0.685,
+    "end": 1.37
+   },
+   {
+    "w": "kumandaya",
+    "start": 1.463,
+    "end": 2.009
+   },
+   {
+    "w": "tapıyor!",
+    "start": 2.067,
+    "end": 2.972
+   }
+  ],
+  "i": 5,
+  "file": "ses/05.mp3",
+  "dur": 3.004
+ },
+ {
+  "speaker": "HİKMET",
+  "text": "Pil kapağı yok. Olmaz.",
+  "words": [
+   {
+    "w": "Pil",
+    "start": 0.0,
+    "end": 0.255
+   },
+   {
+    "w": "kapağı",
+    "start": 0.325,
+    "end": 0.731
+   },
+   {
+    "w": "yok.",
+    "start": 0.789,
+    "end": 1.207
+   },
+   {
+    "w": "Olmaz.",
+    "start": 1.533,
+    "end": 2.368
+   }
+  ],
+  "i": 6,
+  "file": "ses/06.mp3",
+  "dur": 2.403
+ },
+ {
+  "speaker": "TUNCAY",
+  "text": "Dayı, bu kumanda... bizi zaplıyor!",
+  "words": [
+   {
+    "w": "Dayı,",
+    "start": 0.0,
+    "end": 0.522
+   },
+   {
+    "w": "bu",
+    "start": 0.65,
+    "end": 0.743
+   },
+   {
+    "w": "kumanda...",
+    "start": 0.778,
+    "end": 1.324
+   },
+   {
+    "w": "bizi",
+    "start": 1.393,
+    "end": 1.614
+   },
+   {
+    "w": "zaplıyor!",
+    "start": 1.66,
+    "end": 2.508
+   }
+  ],
+  "i": 7,
+  "file": "ses/07.mp3",
+  "dur": 2.534
+ },
+ {
+  "speaker": "HİKMET",
+  "text": "Olmaz.",
+  "words": [
+   {
+    "w": "Olmaz.",
+    "start": 0.0,
+    "end": 0.836
+   }
+  ],
+  "i": 8,
+  "file": "ses/08.mp3",
+  "dur": 0.862
+ },
+ {
+  "speaker": "HİKMET",
+  "text": "Olmaz.",
+  "words": [
+   {
+    "w": "Olmaz.",
+    "start": 0.0,
+    "end": 0.836
+   }
+  ],
+  "i": 9,
+  "file": "ses/09.mp3",
+  "dur": 0.862
+ },
+ {
+  "speaker": "HİKMET",
+  "text": "Olmaz.",
+  "words": [
+   {
+    "w": "Olmaz.",
+    "start": 0.0,
+    "end": 0.882
+   }
+  ],
+  "i": 10,
+  "file": "ses/10.mp3",
+  "dur": 0.914
+ },
+ {
+  "speaker": "TUNCAY",
+  "text": "Burası... bizim ev mi?",
+  "words": [
+   {
+    "w": "Burası...",
+    "start": 0.0,
+    "end": 0.789
+   },
+   {
+    "w": "bizim",
+    "start": 1.173,
+    "end": 1.428
+   },
+   {
+    "w": "ev",
+    "start": 1.474,
+    "end": 1.556
+   },
+   {
+    "w": "mi?",
+    "start": 1.602,
+    "end": 1.997
+   }
+  ],
+  "i": 11,
+  "file": "ses/11.mp3",
+  "dur": 2.038
+ },
+ {
+  "speaker": "HİKMET",
+  "text": "Değil. Bizim koltuk daha rahat.",
+  "words": [
+   {
+    "w": "Değil.",
+    "start": 0.0,
+    "end": 0.557
+   },
+   {
+    "w": "Bizim",
+    "start": 1.161,
+    "end": 1.591
+   },
+   {
+    "w": "koltuk",
+    "start": 1.683,
+    "end": 2.125
+   },
+   {
+    "w": "daha",
+    "start": 2.194,
+    "end": 2.438
+   },
+   {
+    "w": "rahat.",
+    "start": 2.485,
+    "end": 3.158
+   }
+  ],
+  "i": 12,
+  "file": "ses/12.mp3",
+  "dur": 3.187
+ },
+ {
+  "speaker": "TUNCAY",
+  "text": "Kumanda... koltuğun altındaymış.",
+  "words": [
+   {
+    "w": "Kumanda...",
+    "start": 0.0,
+    "end": 0.755
+   },
+   {
+    "w": "koltuğun",
+    "start": 0.964,
+    "end": 1.335
+   },
+   {
+    "w": "altındaymış.",
+    "start": 1.393,
+    "end": 2.368
+   }
+  ],
+  "i": 13,
+  "file": "ses/13.mp3",
+  "dur": 2.403
+ },
+ {
+  "speaker": "HİKMET",
+  "text": "Biliyorum.",
+  "words": [
+   {
+    "w": "Biliyorum.",
+    "start": 0.0,
+    "end": 0.929
+   }
+  ],
+  "i": 14,
+  "file": "ses/14.mp3",
+  "dur": 0.967
+ },
+ {
+  "speaker": "TUNCAY",
+  "text": "Ne?! Biliyor muydun? O zaman bütün bunlar niye?!",
+  "words": [
+   {
+    "w": "Ne?!",
+    "start": 0.0,
+    "end": 0.511
+   },
+   {
+    "w": "Biliyor",
+    "start": 1.022,
+    "end": 1.347
+   },
+   {
+    "w": "muydun?",
+    "start": 1.393,
+    "end": 1.8
+   },
+   {
+    "w": "O",
+    "start": 2.183,
+    "end": 2.252
+   },
+   {
+    "w": "zaman",
+    "start": 2.322,
+    "end": 2.577
+   },
+   {
+    "w": "bütün",
+    "start": 2.624,
+    "end": 2.891
+   },
+   {
+    "w": "bunlar",
+    "start": 2.937,
+    "end": 3.274
+   },
+   {
+    "w": "niye?!",
+    "start": 3.344,
+    "end": 4.087
+   }
+  ],
+  "i": 15,
+  "file": "ses/15.mp3",
+  "dur": 4.127
+ },
+ {
+  "speaker": "HİKMET",
+  "text": "Kalkmak istemedim.",
+  "words": [
+   {
+    "w": "Kalkmak",
+    "start": 0.0,
+    "end": 0.511
+   },
+   {
+    "w": "istemedim.",
+    "start": 0.592,
+    "end": 1.486
+   }
+  ],
+  "i": 16,
+  "file": "ses/16.mp3",
+  "dur": 1.515
+ },
+ {
+  "speaker": "HİKMET",
+  "text": "Hadi. Başka kanala bakalım.",
+  "words": [
+   {
+    "w": "Hadi.",
+    "start": 0.0,
+    "end": 0.464
+   },
+   {
+    "w": "Başka",
+    "start": 0.789,
+    "end": 1.138
+   },
+   {
+    "w": "kanala",
+    "start": 1.196,
+    "end": 1.509
+   },
+   {
+    "w": "bakalım.",
+    "start": 1.556,
+    "end": 2.229
+   }
+  ],
+  "i": 17,
+  "file": "ses/17.mp3",
+  "dur": 2.273
+ }
+]

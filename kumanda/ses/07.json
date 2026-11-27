@@ -1,0 +1,31 @@
+{
+ "speaker": "TUNCAY",
+ "text": "Dayı, bu kumanda... bizi zaplıyor!",
+ "words": [
+  {
+   "w": "Dayı,",
+   "start": 0.0,
+   "end": 0.522
+  },
+  {
+   "w": "bu",
+   "start": 0.65,
+   "end": 0.743
+  },
+  {
+   "w": "kumanda...",
+   "start": 0.778,
+   "end": 1.324
+  },
+  {
+   "w": "bizi",
+   "start": 1.393,
+   "end": 1.614
+  },
+  {
+   "w": "zaplıyor!",
+   "start": 1.66,
+   "end": 2.508
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "speaker": "HİKMET",
+ "text": "Kalkmak istemedim.",
+ "words": [
+  {
+   "w": "Kalkmak",
+   "start": 0.0,
+   "end": 0.511
+  },
+  {
+   "w": "istemedim.",
+   "start": 0.592,
+   "end": 1.486
+  }
+ ]
+}

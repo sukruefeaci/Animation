@@ -1,0 +1,26 @@
+{
+ "speaker": "HİKMET",
+ "text": "Pil kapağı yok. Olmaz.",
+ "words": [
+  {
+   "w": "Pil",
+   "start": 0.0,
+   "end": 0.255
+  },
+  {
+   "w": "kapağı",
+   "start": 0.325,
+   "end": 0.731
+  },
+  {
+   "w": "yok.",
+   "start": 0.789,
+   "end": 1.207
+  },
+  {
+   "w": "Olmaz.",
+   "start": 1.533,
+   "end": 2.368
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+1
+00:00:00,450 --> 00:00:04,908
+TUNCAY: Dayı! Salonda portal açık! Neden salonda portal açık?!
+
+2
+00:00:05,150 --> 00:00:07,050
+HİKMET: Kumanda kayboldu.
+
+3
+00:00:07,100 --> 00:00:10,235
+TUNCAY: Kumanda mı? Koltuğun altına baktın mı?
+
+4
+00:00:10,100 --> 00:00:14,680
+HİKMET: Bakmadım. Kumandanın kaybolmadığı bir evrene bakacağım.
+
+5
+00:00:16,200 --> 00:00:19,251
+TUNCAY: Dayı, buradakiler kumandaya tapıyor!
+
+6
+00:00:19,700 --> 00:00:22,081
+HİKMET: Pil kapağı yok. Olmaz.
+
+7
+00:00:23,100 --> 00:00:26,000
+TUNCAY: Dayı, bu kumanda... bizi zaplıyor!
+
+8
+00:00:26,200 --> 00:00:27,280
+HİKMET: Olmaz.
+
+9
+00:00:27,600 --> 00:00:28,580
+HİKMET: Olmaz.
+
+10
+00:00:28,900 --> 00:00:29,880
+HİKMET: Olmaz.
+
+11
+00:00:31,000 --> 00:00:33,194
+TUNCAY: Burası... bizim ev mi?
+
+12
+00:00:33,500 --> 00:00:36,756
+HİKMET: Değil. Bizim koltuk daha rahat.
+
+13
+00:00:37,600 --> 00:00:39,790
+TUNCAY: Kumanda... koltuğun altındaymış.
+
+14
+00:00:42,800 --> 00:00:44,288
+HİKMET: Biliyorum.
+
+15
+00:00:44,300 --> 00:00:48,435
+TUNCAY: Ne?! Biliyor muydun? O zaman bütün bunlar niye?!
+
+16
+00:00:49,200 --> 00:00:51,159
+HİKMET: Kalkmak istemedim.
+
+17
+00:00:51,900 --> 00:00:54,388
+HİKMET: Hadi. Başka kanala bakalım.

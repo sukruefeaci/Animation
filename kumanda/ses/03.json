@@ -1,0 +1,36 @@
+{
+ "speaker": "TUNCAY",
+ "text": "Kumanda mı? Koltuğun altına baktın mı?",
+ "words": [
+  {
+   "w": "Kumanda",
+   "start": 0.0,
+   "end": 0.627
+  },
+  {
+   "w": "mı?",
+   "start": 0.708,
+   "end": 0.952
+  },
+  {
+   "w": "Koltuğun",
+   "start": 1.045,
+   "end": 1.44
+  },
+  {
+   "w": "altına",
+   "start": 1.498,
+   "end": 1.776
+  },
+  {
+   "w": "baktın",
+   "start": 1.823,
+   "end": 2.206
+  },
+  {
+   "w": "mı?",
+   "start": 2.252,
+   "end": 2.786
+  }
+ ]
+}

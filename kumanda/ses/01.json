@@ -1,0 +1,46 @@
+{
+ "speaker": "TUNCAY",
+ "text": "Dayı! Salonda portal açık! Neden salonda portal açık?!",
+ "words": [
+  {
+   "w": "Dayı!",
+   "start": 0.0,
+   "end": 0.615
+  },
+  {
+   "w": "Salonda",
+   "start": 0.766,
+   "end": 1.324
+  },
+  {
+   "w": "portal",
+   "start": 1.37,
+   "end": 1.718
+  },
+  {
+   "w": "açık!",
+   "start": 1.776,
+   "end": 2.171
+  },
+  {
+   "w": "Neden",
+   "start": 2.287,
+   "end": 2.717
+  },
+  {
+   "w": "salonda",
+   "start": 2.833,
+   "end": 3.262
+  },
+  {
+   "w": "portal",
+   "start": 3.32,
+   "end": 3.68
+  },
+  {
+   "w": "açık?!",
+   "start": 3.738,
+   "end": 4.412
+  }
+ ]
+}

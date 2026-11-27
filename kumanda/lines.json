@@ -1,0 +1,104 @@
+[
+ {
+  "id": "L01",
+  "who": "TUNCAY",
+  "text": "Dayı! Salonda portal açık! Neden salonda portal açık?!",
+  "file": "ses/01.mp3"
+ },
+ {
+  "id": "L02",
+  "who": "HİKMET",
+  "text": "Kumanda kayboldu.",
+  "file": "ses/02.mp3"
+ },
+ {
+  "id": "L03",
+  "who": "TUNCAY",
+  "text": "Kumanda mı? Koltuğun altına baktın mı?",
+  "file": "ses/03.mp3"
+ },
+ {
+  "id": "L04",
+  "who": "HİKMET",
+  "text": "Bakmadım. Kumandanın kaybolmadığı bir evrene bakacağım.",
+  "file": "ses/04.mp3"
+ },
+ {
+  "id": "L05",
+  "who": "TUNCAY",
+  "text": "Dayı, buradakiler kumandaya tapıyor!",
+  "file": "ses/05.mp3"
+ },
+ {
+  "id": "L06",
+  "who": "HİKMET",
+  "text": "Pil kapağı yok. Olmaz.",
+  "file": "ses/06.mp3"
+ },
+ {
+  "id": "L07",
+  "who": "TUNCAY",
+  "text": "Dayı, bu kumanda... bizi zaplıyor!",
+  "file": "ses/07.mp3"
+ },
+ {
+  "id": "L08",
+  "who": "HİKMET",
+  "text": "Olmaz.",
+  "file": "ses/08.mp3"
+ },
+ {
+  "id": "L09",
+  "who": "HİKMET",
+  "text": "Olmaz.",
+  "file": "ses/09.mp3"
+ },
+ {
+  "id": "L10",
+  "who": "HİKMET",
+  "text": "Olmaz.",
+  "file": "ses/10.mp3"
+ },
+ {
+  "id": "L11",
+  "who": "TUNCAY",
+  "text": "Burası... bizim ev mi?",
+  "file": "ses/11.mp3"
+ },
+ {
+  "id": "L12",
+  "who": "HİKMET",
+  "text": "Değil. Bizim koltuk daha rahat.",
+  "file": "ses/12.mp3"
+ },
+ {
+  "id": "L13",
+  "who": "TUNCAY",
+  "text": "Kumanda... koltuğun altındaymış.",
+  "file": "ses/13.mp3"
+ },
+ {
+  "id": "L14",
+  "who": "HİKMET",
+  "text": "Biliyorum.",
+  "file": "ses/14.mp3"
+ },
+ {
+  "id": "L15",
+  "who": "TUNCAY",
+  "text": "Ne?! Biliyor muydun? O zaman bütün bunlar niye?!",
+  "file": "ses/15.mp3"
+ },
+ {
+  "id": "L16",
+  "who": "HİKMET",
+  "text": "Kalkmak istemedim.",
+  "file": "ses/16.mp3"
+ },
+ {
+  "id": "L17",
+  "who": "HİKMET",
+  "text": "Hadi. Başka kanala bakalım.",
+  "file": "ses/17.mp3"
+ }
+]

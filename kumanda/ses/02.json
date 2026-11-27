@@ -1,0 +1,16 @@
+{
+ "speaker": "HİKMET",
+ "text": "Kumanda kayboldu.",
+ "words": [
+  {
+   "w": "Kumanda",
+   "start": 0.0,
+   "end": 0.511
+  },
+  {
+   "w": "kayboldu.",
+   "start": 0.569,
+   "end": 1.533
+  }
+ ]
+}

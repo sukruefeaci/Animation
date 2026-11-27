@@ -1,0 +1,26 @@
+{
+ "speaker": "HİKMET",
+ "text": "Hadi. Başka kanala bakalım.",
+ "words": [
+  {
+   "w": "Hadi.",
+   "start": 0.0,
+   "end": 0.464
+  },
+  {
+   "w": "Başka",
+   "start": 0.789,
+   "end": 1.138
+  },
+  {
+   "w": "kanala",
+   "start": 1.196,
+   "end": 1.509
+  },
+  {
+   "w": "bakalım.",
+   "start": 1.556,
+   "end": 2.229
+  }
+ ]
+}

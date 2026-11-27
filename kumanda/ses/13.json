@@ -1,0 +1,21 @@
+{
+ "speaker": "TUNCAY",
+ "text": "Kumanda... koltuğun altındaymış.",
+ "words": [
+  {
+   "w": "Kumanda...",
+   "start": 0.0,
+   "end": 0.755
+  },
+  {
+   "w": "koltuğun",
+   "start": 0.964,
+   "end": 1.335
+  },
+  {
+   "w": "altındaymış.",
+   "start": 1.393,
+   "end": 2.368
+  }
+ ]
+}
