@@ -1,0 +1,14 @@
+# Montaj araç seti (hepsi açık kaynak, PyPI'dan)
+opencv-python-headless  # PySceneDetect ve görüntü işleme için
+moviepy            # kodla kurgu: klip birleştirme, geçiş, yazı
+scenedetect         # PySceneDetect: klip içi kesmeleri bulma
+pysubs2            # SRT/ASS altyazı üretme ve stil
+pydub
+audioop-lts        # pydub için (Python 3.13)
+pyloudnorm         # YouTube için ses seviyesi (LUFS) ölçümü
+soundfile
+numpy
+opentimelineio     # kurguyu DaVinci Resolve / Premiere'e aktarma
+color-matcher      # klipler arası renk eşleme
+elevenlabs         # Türkçe seslendirme, ses efekti
+auto-editor        # sessiz/boş kısımları otomatik kesme
