@@ -3,8 +3,8 @@
 Dizi montajında kullanılan açık kaynak araçlar. Hepsi PyPI'dan kurulur:
 
 ```bash
-python3 -m venv ~/montaj-venv
-~/montaj-venv/bin/pip install -r montaj/requirements.txt
+python3 -m venv montaj/.venv
+montaj/.venv/bin/pip install -r montaj/requirements.txt
 ```
 
 | İş | Araç |
