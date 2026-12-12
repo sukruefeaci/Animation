@@ -1,0 +1,226 @@
+[
+  {
+    "klip": 2,
+    "zaman": 15,
+    "karakter": "KAAN",
+    "soyleyis": "calls over his shoulder to a friend off-screen, without stopping",
+    "metin": "Geliyorum, bekle!"
+  },
+  {
+    "klip": 3,
+    "zaman": 24,
+    "karakter": "SELIN",
+    "soyleyis": "says warmly",
+    "metin": "Deniz, değil mi? İzmir'den. Hoş geldin."
+  },
+  {
+    "klip": 3,
+    "zaman": 27,
+    "karakter": "DENIZ",
+    "soyleyis": "says quietly, gripping the sketchbook",
+    "metin": "Teşekkürler hocam."
+  },
+  {
+    "klip": 4,
+    "zaman": 34,
+    "karakter": "SELIN",
+    "soyleyis": "says calmly to the class",
+    "metin": "Arkadaşlar, bu Deniz. Bugünden itibaren bizimle."
+  },
+  {
+    "klip": 6,
+    "zaman": 57,
+    "karakter": "KAAN",
+    "soyleyis": "says flatly, looking down at her",
+    "metin": "Orası benim yerim."
+  },
+  {
+    "klip": 7,
+    "zaman": 61,
+    "karakter": "DENIZ",
+    "soyleyis": "says quietly without moving",
+    "metin": "Boştu ama."
+  },
+  {
+    "klip": 7,
+    "zaman": 64,
+    "karakter": "KAAN",
+    "soyleyis": "says low, leaning in",
+    "metin": "Hep boş olur. Ben gelene kadar."
+  },
+  {
+    "klip": 8,
+    "zaman": 71,
+    "karakter": "SELIN",
+    "soyleyis": "says evenly, without looking away from him",
+    "metin": "Kaan. Ön sıra boş. Otur lütfen."
+  },
+  {
+    "klip": 9,
+    "zaman": 80.5,
+    "karakter": "MERT",
+    "soyleyis": "whispers, delighted",
+    "metin": "Kanka, ilk gün yerini kaptırdın. Efsane."
+  },
+  {
+    "klip": 10,
+    "zaman": 93,
+    "karakter": "ECE",
+    "soyleyis": "whispers fast, grinning",
+    "metin": "Takma onu. Ben Ece. Bu arada şu an herkes seni konuşuyor."
+  },
+  {
+    "klip": 11,
+    "zaman": 100.5,
+    "karakter": "SELIN",
+    "soyleyis": "reads aloud slowly from the book",
+    "metin": "Her yüzün arkasında, söylenmemiş bir cümle durur."
+  },
+  {
+    "klip": 12,
+    "zaman": 110.5,
+    "karakter": "SELIN",
+    "soyleyis": "asks gently",
+    "metin": "Deniz, sen ne anladın bu dizeden?"
+  },
+  {
+    "klip": 12,
+    "zaman": 115,
+    "karakter": "DENIZ",
+    "soyleyis": "says quietly, after a swallow",
+    "metin": "Bence... kimse göründüğü gibi değil."
+  },
+  {
+    "klip": 13,
+    "zaman": 123,
+    "karakter": "ECE",
+    "soyleyis": "calls back over her shoulder",
+    "metin": "Gel, sana okulu anlatayım. Kim kimdir, kim kimle küs."
+  },
+  {
+    "klip": 14,
+    "zaman": 133,
+    "karakter": "ECE",
+    "soyleyis": "says, pointing with the simit",
+    "metin": "O Kaan. Basketbol takımının kaptanı. Herkes ona aşık, o kimseye."
+  },
+  {
+    "klip": 15,
+    "zaman": 141,
+    "karakter": "MERT",
+    "soyleyis": "says with a straight face",
+    "metin": "Yalan. Bana aşık."
+  },
+  {
+    "klip": 15,
+    "zaman": 146,
+    "karakter": "MERT",
+    "soyleyis": "says to Deniz, pushing his glasses up",
+    "metin": "Doğum gününü söyle, haftanın hangi günü olduğunu söyleyeyim."
+  },
+  {
+    "klip": 16,
+    "zaman": 150.5,
+    "karakter": "DENIZ",
+    "soyleyis": "says",
+    "metin": "On dört Mart."
+  },
+  {
+    "klip": 16,
+    "zaman": 153,
+    "karakter": "MERT",
+    "soyleyis": "says with total confidence",
+    "metin": "Salı. O gün yağmur yağıyordu."
+  },
+  {
+    "klip": 16,
+    "zaman": 155,
+    "karakter": "ECE",
+    "soyleyis": "asks, astonished",
+    "metin": "Nereden biliyorsun?"
+  },
+  {
+    "klip": 16,
+    "zaman": 156,
+    "karakter": "MERT",
+    "soyleyis": "shrugs",
+    "metin": "Bilmiyorum. Uydurdum."
+  },
+  {
+    "klip": 18,
+    "zaman": 173.5,
+    "karakter": "KAAN",
+    "soyleyis": "says low and tight into the phone",
+    "metin": "Baba, antrenmandayım... Tamam. Tamam dedim."
+  },
+  {
+    "klip": 20,
+    "zaman": 193,
+    "karakter": "ANNE",
+    "soyleyis": "calls from another room, off-screen",
+    "metin": "Deniz, yemek soğuyor!"
+  },
+  {
+    "klip": 20,
+    "zaman": 195,
+    "karakter": "DENIZ",
+    "soyleyis": "answers without looking up",
+    "metin": "Geliyorum anne!"
+  },
+  {
+    "klip": 23,
+    "zaman": 226.5,
+    "karakter": "DENIZ",
+    "soyleyis": "whispers to herself",
+    "metin": "Saçmalama Deniz."
+  },
+  {
+    "klip": 24,
+    "zaman": 233,
+    "karakter": "ECE",
+    "soyleyis": "calls loudly down the corridor",
+    "metin": "Deniz! Selin Hoca seni çağırıyor, çabuk!"
+  },
+  {
+    "klip": 26,
+    "zaman": 253.5,
+    "karakter": "MERT",
+    "soyleyis": "asks",
+    "metin": "Kimin o?"
+  },
+  {
+    "klip": 26,
+    "zaman": 255,
+    "karakter": "KAAN",
+    "soyleyis": "says, turning it over",
+    "metin": "Bilmiyorum."
+  },
+  {
+    "klip": 27,
+    "zaman": 263.5,
+    "karakter": "MERT",
+    "soyleyis": "says, delighted",
+    "metin": "Bu benim! Gözlüğümdeki lekeyi bile çizmiş!"
+  },
+  {
+    "klip": 28,
+    "zaman": 277,
+    "karakter": "MERT",
+    "soyleyis": "asks, puzzled",
+    "metin": "Ne var? Kim?"
+  },
+  {
+    "klip": 28,
+    "zaman": 278.5,
+    "karakter": "KAAN",
+    "soyleyis": "says too fast",
+    "metin": "Hiç."
+  },
+  {
+    "klip": 30,
+    "zaman": 295,
+    "karakter": "KAAN",
+    "soyleyis": "says quietly, not letting go",
+    "metin": "Güzel çiziyorsun."
+  }
+]
